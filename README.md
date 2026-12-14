@@ -1,8 +1,8 @@
 # LOAF ACHIEVED — 1 Robot, 1 Starter, 1,000 Hours, 1 Perfect Loaf
 
-[![make.fun LIVE](https://img.shields.io/badge/make.fun-LIVE-brightgreen)](https://make.fun/competitions/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
-[![entry 1024x1024 LIVE](https://img.shields.io/badge/entry-1024x1024%20LIVE-orange)](https://github.com/Gyokuen01/loaf-achieved-robot-sourdough-v2)
-[![stdlib only LIVE](https://img.shields.io/badge/stdlib-only%20LIVE-blue)](https://github.com/Gyokuen01/loaf-achieved-robot-sourdough-v2)
+[![make.fun](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
+[![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/Gyokuen01/loaf-achieved-robot-sourdough-v2/rank.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
+[![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/Gyokuen01/loaf-achieved-robot-sourdough-v2/reward.svg)](https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7)
 
 ![Loaf Achieved: a flour-dusted robot lifting a perfect sourdough loaf like a trophy](asset.png)
 

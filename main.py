@@ -8,7 +8,18 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 ASSET = ROOT / "asset.png"
-ENTRY = ROOT / "entry.png"
+
+
+def entry_path():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
+    if out_dir:
+        return Path(out_dir) / "entry.png"
+    if Path("/output").is_dir():
+        return Path("/output/entry.png")
+    return ROOT / "entry.png"
+
+
+ENTRY = entry_path()
 MAX_BYTES = 1024 * 1024
 EXPECTED = (1024, 1024)
 
@@ -26,10 +37,11 @@ def main():
     if not ASSET.exists():
         print("asset.png missing", file=sys.stderr)
         return 1
+    size = png_size(ASSET)
+    nbytes = ASSET.stat().st_size
+    ENTRY.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ASSET, ENTRY)
     os.chmod(ENTRY, 0o644)
-    size = png_size(ENTRY)
-    nbytes = ENTRY.stat().st_size
     print(f"entry.png {size[0]}x{size[1]} {nbytes} bytes mode 644")
     if size != EXPECTED:
         print(f"gate fail: expected {EXPECTED}, got {size}", file=sys.stderr)
